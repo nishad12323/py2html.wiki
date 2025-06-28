@@ -24,7 +24,7 @@ c) In the browser tab or window title bar.
 d) In the browser's address bar.  
 
 ---
-**[◄ Previous](https://github.com/nishad12323/py2html/wiki/The-Parent-Object) | Next ►**  
+**[◄ Previous](https://github.com/nishad12323/py2html/wiki/The-Parent-Object) | [Next ►](https://github.com/nishad12323/py2html/wiki/Adding-Plain-Text:-The-TextNode)**  
 **[Module Overview](https://github.com/nishad12323/py2html/wiki/Module-1:-Py2HTML-Fundamentals)**
 
 ---
