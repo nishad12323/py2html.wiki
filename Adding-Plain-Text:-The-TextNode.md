@@ -36,10 +36,10 @@ c) `doc("Some text")`
 d) `doc().plain_text("Some text")`  
 
 ---
-[◄ Previous](https://github.com/nishad12323/py2html/wiki/Setting-your-page-topic) | Next ►
+[◄ Previous](https://github.com/nishad12323/py2html/wiki/Setting-your-page-topic) | Next ►  
 [Module Overview](https://github.com/nishad12323/py2html/wiki/Module-1:-Py2HTML-Fundamentals)
 
 ---
-**Answers**
-_Q1:_ C
+**Answers**  
+_Q1:_ C  
 _Q2:_ C
