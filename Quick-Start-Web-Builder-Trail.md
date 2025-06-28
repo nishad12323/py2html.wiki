@@ -5,7 +5,10 @@
 **Goal:** Quickly build and deploy your first static web page.
 
 ## Modules
->### [**Py2HTML Fundamentals**](https://github.com/nishad12323/py2html/wiki/Module-1:-Py2HTML-Fundamentals)
+---
+>### [**Py2HTML Fundamentals**](https://github.com/nishad12323/py2html/wiki/Module-1:-Py2HTML-Fundamentals)  
+>(15-20 minutes)  
+>
 >**Learning Objectives:**
 >* Initialize a Py2HTML `Parent` object.
 >* Set the title of your HTML document.
@@ -14,7 +17,9 @@
 
 ---
 
->### **Building Blocks: Common HTML Elements**
+>### **Building Blocks: Common HTML Elements**  
+>(20-30 minutes)  
+>
 >**Learning Objectives:**
 >* Add headings to your page.
 >* Create buttons with custom text and colors.
@@ -25,9 +30,11 @@
 ---
 
 >### **Saving and Viewing Your HTML**
+>(5-10 minutes)  
+>
 >**Learning Objectives:**
 >* Generate and save your HTML to a file using `saveToFile()`.
 >* Understand the `save()` method for file-like objects.
 >### `START`
-
+---
 
