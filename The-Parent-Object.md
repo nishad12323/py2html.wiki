@@ -29,8 +29,8 @@ c) `new Parent()`
 d) `create_parent()`
 
 ---
-**Next ►**  
-**[Module Overview](https://github.com/nishad12323/py2html/wiki/Module-1:-Py2HTML-Fundamentals)**
+[**Next ►**  
+](https://github.com/nishad12323/py2html/wiki/Setting-your-page-topic)**[Module Overview](https://github.com/nishad12323/py2html/wiki/Module-1:-Py2HTML-Fundamentals)**
 
 ---
 
