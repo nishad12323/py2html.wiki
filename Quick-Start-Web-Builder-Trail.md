@@ -1,5 +1,3 @@
-# Quick Start Web Builder Trail
-
 ## Trail Info
 
 **Goal:** Quickly build and deploy your first static web page.
