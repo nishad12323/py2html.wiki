@@ -1,6 +1,8 @@
 ## Trail Info
 
-**Goal:** Quickly build and deploy your first static web page.
+**Goal:** Quickly build and deploy your first static web page.  
+**Time Estimate:** 40-60 minutes  
+**Difficulty:** Beginner
 
 ## Modules
 ---
