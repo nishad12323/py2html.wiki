@@ -1,4 +1,3 @@
-# Trails  
 
 >## [Quick Start Web Builder Trail](https://github.com/nishad12323/py2html/wiki/Quick-Start-Web-Builder-Trail)
 >Quickly build and deploy your first static web page.
