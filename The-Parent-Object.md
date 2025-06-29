@@ -28,12 +28,12 @@ b) `Parent()`
 c) `new Parent()`  
 d) `create_parent()`
 
----
-[**Next ►**  
-](https://github.com/nishad12323/py2html/wiki/Setting-your-page-topic)**[Module Overview](https://github.com/nishad12323/py2html/wiki/Module-1:-Py2HTML-Fundamentals)**
-
 <details>
 <summary><h2>Answers</h2></summary>
 <b>Q1:</b> B<br>
 <b>Q2:</b> B
 </details>
+
+---
+[**Next ►**  
+](https://github.com/nishad12323/py2html/wiki/Setting-your-page-topic)**[Module Overview](https://github.com/nishad12323/py2html/wiki/Module-1:-Py2HTML-Fundamentals)**
