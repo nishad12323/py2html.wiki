@@ -35,11 +35,13 @@ b) `doc.text("Some text")`
 c) `doc("Some text")`  
 d) `doc().plain_text("Some text")`  
 
+<details>
+<summary><h2>Answers</h2></summary>
+<b>Question 1:</b> B<br>
+<b>Question 2:</b> B
+</details>
+
+
 ---
 [◄ Previous](https://github.com/nishad12323/py2html/wiki/Setting-your-page-topic) | Next ►  
 [Module Overview](https://github.com/nishad12323/py2html/wiki/Module-1:-Py2HTML-Fundamentals)
-
----
-**Answers**  
-_Q1:_ C  
-_Q2:_ C
