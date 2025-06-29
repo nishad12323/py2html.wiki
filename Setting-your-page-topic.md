@@ -25,8 +25,8 @@ d) In the browser's address bar.
 
 <details>
 <summary><h2>Answers</h2></summary>
-<b>Question 1:</b> B<br>
-<b>Question 2:</b> B
+<b>Question 1:</b> C<br>
+<b>Question 2:</b> C
 </details>
  
 
