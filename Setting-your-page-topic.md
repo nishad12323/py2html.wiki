@@ -21,14 +21,15 @@ d) `add_title()`
 a) In the main content area.  
 b) As a large heading on the page.  
 c) In the browser tab or window title bar.  
-d) In the browser's address bar.  
+d) In the browser's address bar. 
+
+<details>
+<summary><h2>Answers</h2></summary>
+<b>Question 1:</b> B<br>
+<b>Question 2:</b> B
+</details>
+ 
 
 ---
 **[◄ Previous](https://github.com/nishad12323/py2html/wiki/The-Parent-Object) | [Next ►](https://github.com/nishad12323/py2html/wiki/Adding-Plain-Text:-The-TextNode)**  
 **[Module Overview](https://github.com/nishad12323/py2html/wiki/Module-1:-Py2HTML-Fundamentals)**
-
----
-
-**Answers**  
-_Q1:_ C  
-_Q2:_ C
