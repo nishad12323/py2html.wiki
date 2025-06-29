@@ -34,7 +34,7 @@ d) `create_parent()`
 
 ---
 <details>
-<summary>Answers</summary>
+<summary><h2>Answers</h2></summary>
 <b>Q1:</b> B<br>
 <b>Q2:</b> B
 </details>
