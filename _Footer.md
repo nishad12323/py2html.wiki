@@ -1,0 +1,1 @@
+<h1 align=center><a href="https://github.com/nishad12323/py2html/wiki/Trails">Explore All Trails</a></h1>
