@@ -33,7 +33,8 @@ d) `create_parent()`
 ](https://github.com/nishad12323/py2html/wiki/Setting-your-page-topic)**[Module Overview](https://github.com/nishad12323/py2html/wiki/Module-1:-Py2HTML-Fundamentals)**
 
 ---
-
-**Answers**  
-_Q1:_ B  
-_Q2:_ B
+<details>
+<summary>Answers</summary>
+<b>Q1:</b> B<br>
+<b>Q2:</b> B
+</details>
