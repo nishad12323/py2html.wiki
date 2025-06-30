@@ -1,8 +1,8 @@
 # The `Parent` Object: Your Web Canvas
 
-At the heart of Py2HTML is the `Parent` class. Think of it as your main HTML document, or a container for other HTML elements. All your web page components will be added to an instance of `Parent`.
+At the very core of Py2HTML is the Parent class. Think of it as the ultimate container for your entire web page, representing the <body> of an HTML document, or sometimes even a <div> that holds other elements. Every piece of content, every button, every image you add will ultimately reside within a Parent object, either directly or nested within other elements that are themselves within a Parent.
 
-To begin, you simply create an instance:
+When you create an instance of Parent, you're essentially setting up an empty canvas. Py2HTML maintains an internal list of all the HTML elements (or "tags") you add to this Parent object. When it's time to generate the HTML, it iterates through this list and compiles everything into a valid web page.
 
 ```Python
 from py2html import Parent
