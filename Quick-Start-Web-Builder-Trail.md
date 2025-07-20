@@ -17,7 +17,7 @@
 
 ---
 
->### **Building Blocks: Common HTML Elements**  
+>### **[Building Blocks: Common HTML Elements](https://github.com/nishad12323/py2html/wiki/Module-2:-Building-Blocks:-Common-HTML-Elements)**  
 >(20-30 minutes)  
 >
 >**Learning Objectives:**
